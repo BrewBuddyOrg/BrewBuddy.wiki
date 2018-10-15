@@ -3,7 +3,7 @@ Op de volgende wijze kun je zelf een reproduceerbare buildomgeving maken die voo
 * Installeer eerst docker
 * Onderstaande is voor een Linux omgeving. Voor Windows of een ander OS zul je even moeten kijken hoe je dit vertaalt. Wellicht wil iemand deze manual vertalen naar Windows / Mac OS?
 
-sudo docker run -p 8080:8080 -v /var/run/docker.sock:/var/run/docker.sock jenkinsci/blueocean --name=brouwhulp-jenkins
+sudo docker run --name=brouwhulp-jenkins -p 8080:8080 -v /var/run/docker.sock:/var/run/docker.sock jenkinsci/blueocean 
 
 note the admin password dumped on log
 
