@@ -1,17 +1,18 @@
-# Algemeen
-Een goed geolied development proces is niet nieuw. In de loop van de decennia zijn er redelijk beproefde methoden beschikbaar. We gebruiken voor BrouwHulp de gangbare GitHub workflow met 1 toevoeging: wij gebruiken een development branch voor de unstable release.
+# General
+A well thought out development process isn't new, we don't need to reinvent the wheel. For BrewBuddy we use a quite standard workflow which is common for Git and Github with the addition that we use a development branch for the unstable releases.
 
 # Branches
 ## Master
-De master branche bevat altijd de 'stable release' oftewel de productieversie. Met deze versie beloven we gebruikers dat ze zonder kleerscheuren een brouwdag succesvol kunnen voorbereiden en uitvoeren. De stable versie is altijd uitvoerig getest door beta-testers. 
+The master branch always contains the latest 'stable release' or the production version. This release is the version end users should use for their brewing sessions. This stable release is thoroughly tested and should be ready to brew.
 
 ## Development
-De development branch is waar de laatste 'unstable release' zich bevindt. In deze versie vinden gebruikers de laatste features en bugfixes, maar een stabiele ervaring is niet gegarandeerd. In de development branch stoppen we alleen opgelost bugs en features die in sub-branches individueel uitvoerig zijn getest. Er mag NIET actief in de development branch worden ontwikkeld. Dus GEEN individuele push/commits naar development! 
+The development branch is the place where the latest 'unstable release' lives. This release contains all the latest features and bugfixes. All these are thoroughly tested in individually. We do not push new or altered code to development, we always use feature branches for this.
 
 ## Feature / bug branches
-Per bug of feature die je wilt gaan oplossen maak je een feature- of bugbranch aan. Deze geef je een logische naam met daarin het nummer van de bug of branch. Bijvoorbeeld: 8-referentiele-integriteit.
-Pas als je de HELE bug hebt opgelost of de feature geimplementeerd doe je een "pull request". Daarmee doe je een verzoek aan anderen om je oplossing te testen. Als deze door meer dan 1 persoon wordt goedgekeurd dan is het request 'approved' en wordt deze gemerged naar de development branch. 
+For every feauture, enhancement or bug you want to fix you create a feature- or bugbranch. We use logical naming for this with the number of the issue on Github. For example: 8-referential-integrity
 
-# Extra informatie
-Meer informatie over hoe dit allemaal werkt vind je hier: https://guides.github.com/introduction/flow/
-LET OP! In deze documentatie is er sprake van terug mergen vanuit feature- en bugbranches naar master. Dat doen wij niet, dus overal waar je 'master' leest mag je dit vervangen door 'development'.
+Only when a developer has fully fixed or created the code for the issue and it is fully tested can the developer perform a 'pull request' for merging back to development. With a 'PR' you request other developers to check your solution and test it. Once more than 1 other developer approves your changes the PR will be merged to development.
+
+# Extra information
+You can find more documentation on this workflow here: https://guides.github.com/introduction/flow/
+NOTE! In this documentation they merge feature- and bugbranches back to master. We don't do that, we merge to development first. 
