@@ -8,5 +8,5 @@ A new English version will follow with the 6.0 release.
 
 # Development of BrewBuddy
 * [Our development process](https://github.com/BrewBuddyOrg/BrewBuddy/wiki/Development-process)
-* [Branching and merging](https://github.com/bliekp/BrouwHulp/wiki/Branching-&-Merging)
+* [Branching and merging](https://github.com/BrewBuddyOrg/BrewBuddy/wiki/Branching-&-Merging)
 * [Versioning](https://github.com/bliekp/BrouwHulp/wiki/Versienummering)
