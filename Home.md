@@ -1,11 +1,12 @@
-Welkom to the BrewBuddy wiki!
+## Welkom to the BrewBuddy wiki!
 
 On this Wiki you can find important information on the development and usage of BrewBuddy.
 
-# Usage of BrouwHulp
-Voorlopig kun je hier een handleiding vinden voor BrouwHulp: [Introductie BrouwHulp Eroica](http://wittepaard.roodetoren.nl/phocadownload/userupload/Introductie%20BrouwHulp%20Eroica.pdf)
+## # Usage of BrewBuddy
+You can find a (Dutch) manual here: [Introductie BrouwHulp Eroica](http://wittepaard.roodetoren.nl/phocadownload/userupload/Introductie%20BrouwHulp%20Eroica.pdf)
+A new English version will follow with the 6.0 release.
 
-# Development of BrouwHulp
-* [Ons development proces](https://github.com/bliekp/BrouwHulp/wiki/Development-proces)
-* [Branching en merging strategie](https://github.com/bliekp/BrouwHulp/wiki/Branching-&-Merging)
-* [Versienummering](https://github.com/bliekp/BrouwHulp/wiki/Versienummering)
+# Development of BrewBuddy
+* [Our development process](https://github.com/bliekp/BrouwHulp/wiki/Development-proces)
+* [Branching and merging](https://github.com/bliekp/BrouwHulp/wiki/Branching-&-Merging)
+* [Versioning](https://github.com/bliekp/BrouwHulp/wiki/Versienummering)
